@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tommaso Patrini - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/icons/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <!-- Il logo è un link alla home e ha la classe 'active' per l'underline fisso -->
+            <a href="#" class="logo active">TOMMASO PATRINI</a>
+            <nav class="nav-links">
+                <!-- I link hanno la classe 'animate-underline' per l'animazione al passaggio del mouse -->
+                <a href="design.html" class="nav-item animate-underline">Design</a>
+                <a href="photo-video.html" class="nav-item animate-underline">Photo & Video</a>
+                <a href="about.html" class="nav-item animate-underline">About</a>
+                <a href="contact.html" class="nav-item animate-underline">Contact</a>
+            </nav>
+            <!-- Burger menu per mobile -->
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overlay del menu mobile, inizialmente nascosto -->
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu-close">&times;</div>
+        <nav class="mobile-nav-links">
+            <a href="design.html" class="mobile-nav-item">Design</a>
+            <a href="photo-video.html" class="mobile-nav-item">Photo & Video</a>
+            <a href="about.html" class="mobile-nav-item">About</a>
+            <a href="contact.html" class="mobile-nav-item">Contact</a>
+        </nav>
+    </div>
+
+    <main class="content-wrapper">
+        <section class="home-intro container">
+            <div class="grid">
+                <!-- Primo blocco di testo -->
+                <div class="text-block text-block-1 col-start-1 col-end-4">
+                    <p>Communication Design Student</p>
+                    <p>Politecnico di Milano, Italy</p>
+                </div>
+                <!-- Secondo blocco di testo -->
+                <div class="text-block text-block-2 col-start-4 col-end-7">
+                    <p>Cassano Magnago (Va)</p>
+                    <p>tommypatrini@gmail.com</p>
+                    <p>(+39) 392 4877065</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione Immagini Carousel (Slideshow) -->
+        <section class="image-carousel-section container">
+            <div class="image-carousel">
+                <div class="carousel-images">
+                    <!-- Immagini placeholder. Sostituisci con i tuoi percorsi reali. Circa 20 immagini. -->
+                    <img src="assets/images/home/design.jpg" alt="Image 1">
+                    <img src="assets/images/home/design2.jpg" alt="Image 2">
+                    <img src="assets/images/home/rewind.jpg" alt="Image 3">
+                    <img src="assets/images/home/rewind3.jpg" alt="Image 4">
+                    <img src="assets/images/home/beazley3.jpg" alt="Image 5">
+                    <img src="assets/images/home/beazley.jpg" alt="Image 6">
+                    <img src="assets/images/home/ageusia.jpg" alt="Image 7">
+                    <img src="assets/images/home/ageusia2.jpg" alt="Image 8">
+                    <img src="assets/images/home/ageusia3.jpg" alt="Image 9">
+                    <img src="assets/images/home/cometa.jpg" alt="Image 10">
+                    <img src="assets/images/home/cometa2.jpg" alt="Image 11">
+                    <img src="assets/images/home/intercept.jpg" alt="Image 12">
+                    <img src="assets/images/home/intercept2.jpg" alt="Image 13">
+                    <img src="assets/images/home/intercept4.jpg" alt="Image 14">
+                    <img src="assets/images/home/letmein.JPG" alt="Image 15">
+                    <img src="assets/images/home/letmein2.JPG" alt="Image 16">
+                    <img src="assets/images/home/letmein3.jpg" alt="Image 17">
+                    <img src="assets/images/home/rewind4.jpg" alt="Image 18">
+                    <img src="assets/images/home/exnova.jpg" alt="Image 19">
+                    <img src="assets/images/home/exnova2.jpg" alt="Image 20">
+                    <img src="assets/images/home/sexting.jpg" alt="Image 21">
+                    <img src="assets/images/home/sexting2.jpg" alt="Image 22">
+                    <img src="assets/images/home/sexting3.jpg" alt="Image 23">
+                    <img src="assets/images/home/dolomiti.jpg" alt="Image 24">
+                    <img src="assets/images/home/street2.jpg" alt="Image 25">
+                    <img src="assets/images/home/street.jpg" alt="Image 26">
+                    <img src="assets/images/home/design3.jpg" alt="Image 27">
+                    <img src="assets/images/home/design4.jpg" alt="Image 28">
+                    <img src="assets/images/home/design5.jpg" alt="Image 29">
+                    <img src="assets/images/home/design6.jpg" alt="Image 30">
+                    <img src="assets/images/home/design7.jpg" alt="Image 31">
+                </div>
+                <!-- Testi sovrapposti al carousel -->
+                <div class="carousel-texts grid">
+                    <span class="carousel-text left col-start-1">Tommaso Patrini</span>
+                    <span class="carousel-text center col-start-3">Portfolio</span>
+                    <span class="carousel-text right col-end-13">2025</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-links container">
+            <div class="grid">
+            <div class="home-text-block col-start-1 col-end-4">
+                <p>Here you can see my work:</p>
+            </div>
+            <div class="home-nav-block col-start-4 col-end-7">
+                <a href="design.html" class="home-nav-item"> Communication Design
+                <span class="arrow-icon-svg">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <path d="M7 17L17 7M17 7H8M17 7V16" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </g>
+                    </svg>
+                </span>
+                </a>
+                <a href="photo-video.html" class="home-nav-item"> Photography & Video Making
+                <span class="arrow-icon-svg">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <path d="M7 17L17 7M17 7H8M17 7V16" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </g>
+                    </svg>
+                </span>
+                </a>
+            </div>
+            </div>
+            <!-- Spazio di 60px tra i due blocchi -->
+            <div style="height:60px;"></div>
+            <div class="grid">
+            <div class="home-text-block col-start-1 col-end-4">
+                <p>For any information, <br> don't hesitate to contact me:</p>
+            </div>
+            <div class="home-nav-block col-start-4 col-end-7">
+                <a href="contact.html" class="home-nav-item">Contact
+                  <span class="arrow-icon-svg">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <path d="M7 17L17 7M17 7H8M17 7V16" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </g>
+                    </svg>
+                  </span>
+                </a>
+                <a href="mailto:tommypatrini@gmail.com" class="home-nav-item"> tommypatrini@gmail.com
+                  <span class="arrow-icon-svg">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <path d="M7 17L17 7M17 7H8M17 7V16" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </g>
+                    </svg>
+                  </span>
+                </a>
+                <a href="https://www.instagram.com/patrinitommaso/" class="home-nav-item"> @patrinitommaso
+                  <span class="arrow-icon-svg">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <path d="M7 17L17 7M17 7H8M17 7V16" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </g>
+                    </svg>
+                  </span>
+                </a>
+            </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer scorrevole -->
+    <footer class="scrolling-footer">
+        <div class="scrolling-text-container">
+            <span class="scrolling-text">TOMMASO PATRINI / VISUAL DESIGNER / PHOTOGRAPHER / FILM MAKER / 2025 ® / ALL RIGHTS RESERVED /</span>
+            <span class="scrolling-text">TOMMASO PATRINI / VISUAL DESIGNER / PHOTOGRAPHER / FILM MAKER / 2025 ® / ALL RIGHTS RESERVED /</span>
+            <span class="scrolling-text">TOMMASO PATRINI / VISUAL DESIGNER / PHOTOGRAPHER / FILM MAKER / 2025 ® / ALL RIGHTS RESERVED /</span>
+            <span class="scrolling-text">TOMMASO PATRINI / VISUAL DESIGNER / PHOTOGRAPHER / FILM MAKER / 2025 ® / ALL RIGHTS RESERVED /</span>
+            <span class="scrolling-text">TOMMASO PATRINI / VISUAL DESIGNER / PHOTOGRAPHER / FILM MAKER / 2025 ® / ALL RIGHTS RESERVED /</span>
+            <span class="scrolling-text">TOMMASO PATRINI / VISUAL DESIGNER / PHOTOGRAPHER / FILM MAKER / 2025 ® / ALL RIGHTS RESERVED /</span>
+        </div>
+    </footer>
+
+    <div class="custom-cursor"></div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
